@@ -29,8 +29,9 @@ with gr.Blocks() as demo:
 demo.launch(theme=theme)
 ```
 
-Une démo complète est fournie dans [`demo.py`](./demo.py) :
+L'application Gradio prête à l'emploi est [`app.py`](./app.py) (point
+d'entrée conventionnel) ; elle applique le thème via `demo.launch(theme=theme)` :
 
 ```bash
-python demo.py
+python app.py
 ```
