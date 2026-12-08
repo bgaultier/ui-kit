@@ -91,3 +91,7 @@ AGENTS.md
 .agents/skills/
 openspec/
 skills-lock.json
+
+# Python
+__pycache__/
+*.pyc
